@@ -89,7 +89,7 @@
 </picture>
 
 <!--RECENT:START-->
-近期更新：[AskMiao](https://github.com/Scorpio-meow/AskMiao)（12-25） · [ListenMiao](https://github.com/Scorpio-meow/ListenMiao)（12-24） · [DrillMiao](https://github.com/Scorpio-meow/DrillMiao)（12-24） · [CallMiao](https://github.com/Scorpio-meow/CallMiao)（12-24） · [Threads-skill](https://github.com/Scorpio-meow/Threads-skill)（12-22）
+近期更新：[AskMiao](https://github.com/Scorpio-meow/AskMiao)（12-25） · [ListenMiao](https://github.com/Scorpio-meow/ListenMiao)（12-25） · [Threads-skill](https://github.com/Scorpio-meow/Threads-skill)（12-25） · [LINE-skill](https://github.com/Scorpio-meow/LINE-skill)（12-25） · [DrillMiao](https://github.com/Scorpio-meow/DrillMiao)（12-24）
 <!--RECENT:END-->
 
 <h2>
