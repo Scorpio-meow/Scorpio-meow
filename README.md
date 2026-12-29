@@ -79,17 +79,17 @@ bunx skills add Scorpio-meow/senior-network-engineer-skill-bundle --skill '*' -g
   <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/skyline-night.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-night-narrow.svg">
   <source media="(max-width: 899px)" srcset="assets/skyline-dawn-narrow.svg">
-  <img src="assets/skyline-dawn.svg" alt="近 12 個月 2,374 次貢獻：1 月 53、2 月 51、3 月 82、4 月 95、5 月 125、6 月 122、7 月 153、8 月 74、9 月 118、10 月 662、11 月 467、12 月 372" width="100%">
+  <img src="assets/skyline-dawn.svg" alt="近 12 個月 2,382 次貢獻：1 月 53、2 月 51、3 月 82、4 月 95、5 月 125、6 月 122、7 月 153、8 月 74、9 月 118、10 月 662、11 月 467、12 月 380" width="100%">
 </picture></p>
 <!--SKYLINE:END-->
 
 <!--VERSIONS:START-->
 | 專案 | 最新版本 | 日期 |
 | --- | --- | --- |
+| [ListenMiao](https://github.com/Scorpio-meow/ListenMiao) | [v0.7.33](https://github.com/Scorpio-meow/ListenMiao/releases/tag/v0.7.33) | 2026-&NoBreak;12-&NoBreak;28 |
 | [Threadkeep](https://github.com/Scorpio-meow/Threadkeep) | [v2.12.1](https://github.com/Scorpio-meow/Threadkeep/releases/tag/v2.12.1) | 2026-&NoBreak;12-&NoBreak;27 |
 | [AskMiao](https://github.com/Scorpio-meow/AskMiao) | [v2026.12.3](https://github.com/Scorpio-meow/AskMiao/releases/tag/v2026.12.3) | 2026-&NoBreak;12-&NoBreak;27 |
 | [LINE-skill](https://github.com/Scorpio-meow/LINE-skill) | [v1.3](https://github.com/Scorpio-meow/LINE-skill/releases/tag/v1.3) | 2026-&NoBreak;12-&NoBreak;26 |
-| [ListenMiao](https://github.com/Scorpio-meow/ListenMiao) | [v0.7.32](https://github.com/Scorpio-meow/ListenMiao/releases/tag/v0.7.32) | 2026-&NoBreak;12-&NoBreak;26 |
 | [Threads-skill](https://github.com/Scorpio-meow/Threads-skill) | [v1.10](https://github.com/Scorpio-meow/Threads-skill/releases/tag/v1.10) | 2026-&NoBreak;12-&NoBreak;25 |
 
 公開儲存庫 18 個（不含 fork）。依主要語言分：JavaScript 8 個、Python 7 個、COBOL 1 個，另外 2 個 GitHub 沒有標示語言。
