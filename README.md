@@ -79,7 +79,7 @@ bunx skills add Scorpio-meow/senior-network-engineer-skill-bundle --skill '*' -g
   <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/skyline-night.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-night-narrow.svg">
   <source media="(max-width: 899px)" srcset="assets/skyline-dawn-narrow.svg">
-  <img src="assets/skyline-dawn.svg" alt="近 12 個月 2,382 次貢獻：1 月 53、2 月 51、3 月 82、4 月 95、5 月 125、6 月 122、7 月 153、8 月 74、9 月 118、10 月 662、11 月 467、12 月 380" width="100%">
+  <img src="assets/skyline-dawn.svg" alt="近 12 個月 2,452 次貢獻：1 月 53、2 月 51、3 月 82、4 月 95、5 月 125、6 月 122、7 月 153、8 月 74、9 月 118、10 月 662、11 月 467、12 月 450" width="100%">
 </picture></p>
 <!--SKYLINE:END-->
 
